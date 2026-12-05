@@ -5,6 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="color-scheme" content="light dark" />
     <link rel="icon" href="data:," />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&family=Black+Ops+One&family=Bungee&family=Cinzel:wght@700;900&family=Cinzel+Decorative:wght@700&family=DotGothic16&family=Fredoka:wght@600;700&family=M+PLUS+Rounded+1c:wght@800&family=MedievalSharp&family=Nosifer&family=Orbitron:wght@700;900&family=Press+Start+2P&family=Space+Mono:ital,wght@0,700;1,700&family=Special+Elite&family=Titan+One&display=swap" rel="stylesheet" />
     <title>ゲーム棚</title>
     <style>
       :root {
@@ -140,6 +143,32 @@
         font-weight: 800;
         letter-spacing: 0.01em;
       }
+      /* ---------- 各ゲーム本体のロゴ書体の再現 ---------- */
+      .t-myfield { font-family: "Titan One", sans-serif; letter-spacing: 0.03em; }
+      .t-guess { font-family: "Special Elite", "Courier New", monospace; letter-spacing: 0.02em; }
+      .t-ashra { font-family: "Cinzel", serif; font-weight: 900; letter-spacing: 0.05em; }
+      .t-chase { font-family: "M PLUS Rounded 1c", sans-serif; font-weight: 800; }
+      .t-spaz { font-family: "Cinzel Decorative", serif; font-weight: 700; letter-spacing: 0.02em; }
+      .t-panic { font-family: "Press Start 2P", monospace; font-size: 0.9rem; line-height: 1.6; }
+      .t-leaguer { font-family: "Black Ops One", sans-serif; letter-spacing: 0.03em; color: #b3541e; }
+      .t-yourtoppia { font-family: "Fredoka", sans-serif; font-weight: 700; letter-spacing: 0.02em; }
+      .t-parallel { font-family: "Space Mono", monospace; font-style: italic; }
+      .t-spectost { font-family: "MedievalSharp", serif; letter-spacing: 0.02em; }
+      .t-survive { font-family: "Orbitron", sans-serif; font-weight: 900; color: #0e7490; text-shadow: 2px 2px 0 rgba(217, 70, 239, 0.35); }
+      .t-bagu { font-family: "DotGothic16", sans-serif; letter-spacing: 0.04em; }
+      .t-futbol { font-family: "Bungee", sans-serif; font-size: 1.02rem; }
+      .t-fishing { font-family: "Baloo 2", sans-serif; font-weight: 800; }
+      .t-forq {
+        font-family: "Nosifer", cursive;
+        font-size: 1.12rem;
+        color: #a31621;
+        text-shadow: 0 2px 6px rgba(163, 22, 33, 0.35);
+      }
+      @media (prefers-color-scheme: dark) {
+        .t-leaguer { color: #f59e0b; }
+        .t-survive { color: #22d3ee; text-shadow: 2px 2px 0 rgba(232, 121, 249, 0.45); }
+        .t-forq { color: #e5484d; text-shadow: 0 2px 8px rgba(229, 72, 77, 0.5); }
+      }
       .kana {
         font-size: 0.8rem;
         color: var(--ink-soft);
@@ -229,7 +258,7 @@
             <span class="icon" aria-hidden="true">🃏</span>
             <span class="body">
               <span class="title-row">
-                <span class="title">MY FIELD</span>
+                <span class="title t-myfield">MY FIELD</span>
                 <span class="kana">マイフィールド</span>
               </span>
               <p class="desc">699枚のカオスカードバトル</p>
@@ -244,7 +273,7 @@
             <span class="icon" aria-hidden="true">🧠</span>
             <span class="body">
               <span class="title-row">
-                <span class="title">Guess mental</span>
+                <span class="title t-guess">Guess mental</span>
                 <span class="kana">ゲスメンタル</span>
               </span>
               <p class="desc">20の質問で相手のテーマを当てる推理ゲーム</p>
@@ -259,7 +288,7 @@
             <span class="icon" aria-hidden="true">🔮</span>
             <span class="body">
               <span class="title-row">
-                <span class="title">ASHRATTöL</span>
+                <span class="title t-ashra">ASHRATTöL</span>
                 <span class="kana">アシュラッテル</span>
               </span>
               <p class="desc">頭を使うルーンのコンボカードゲーム</p>
@@ -274,7 +303,7 @@
             <span class="icon" aria-hidden="true">👹</span>
             <span class="body">
               <span class="title-row">
-                <span class="title">チェイスマン！</span>
+                <span class="title t-chase">チェイスマン！</span>
               </span>
               <p class="desc">最大20人の3D鬼ごっこ</p>
               <span class="meta"><span class="ver">バージョン 9</span></span>
@@ -288,7 +317,7 @@
             <span class="icon" aria-hidden="true">🎲</span>
             <span class="body">
               <span class="title-row">
-                <span class="title">SpaZ TronD</span>
+                <span class="title t-spaz">SpaZ TronD</span>
                 <span class="kana">スペース トロンド</span>
               </span>
               <p class="desc">古代ラテン風の運まかせポーカー</p>
@@ -303,7 +332,7 @@
             <span class="icon" aria-hidden="true">🍔</span>
             <span class="body">
               <span class="title-row">
-                <span class="title">PANIC KITCHEN</span>
+                <span class="title t-panic">PANIC KITCHEN</span>
                 <span class="kana">パニックキッチン</span>
               </span>
               <p class="desc">2人協力のファストフード厨房ゲーム</p>
@@ -318,7 +347,7 @@
             <span class="icon" aria-hidden="true">🏰</span>
             <span class="body">
               <span class="title-row">
-                <span class="title">ATTACK of LEAGUER</span>
+                <span class="title t-leaguer">ATTACK of LEAGUER</span>
                 <span class="kana">アタック オブ リーガー</span>
               </span>
               <p class="desc">タップだけの広い1レーンのタワーディフェンス</p>
@@ -333,7 +362,7 @@
             <span class="icon" aria-hidden="true">🦁</span>
             <span class="body">
               <span class="title-row">
-                <span class="title">Yourtoppia</span>
+                <span class="title t-yourtoppia">Yourtoppia</span>
                 <span class="kana">ユアトピア</span>
               </span>
               <p class="desc">世界一を目指す3D動物園ローグライク</p>
@@ -348,7 +377,7 @@
             <span class="icon" aria-hidden="true">🧵</span>
             <span class="body">
               <span class="title-row">
-                <span class="title">be paralleler' 26</span>
+                <span class="title t-parallel">be paralleler' 26</span>
               </span>
               <p class="desc">数字を言葉で表現して小さい順に出す、ito風の2人協力カードゲーム</p>
               <span class="meta"><span class="ver">バージョン 2</span></span>
@@ -362,7 +391,7 @@
             <span class="icon" aria-hidden="true">🗼</span>
             <span class="body">
               <span class="title-row">
-                <span class="title">SPECTOST dungeon</span>
+                <span class="title t-spectost">SPECTOST dungeon</span>
                 <span class="kana">スペクトスト ダンジョン</span>
               </span>
               <p class="desc">30/60/100階を登るローグライクアクション（武器100種・防具120種、1〜4人協力）</p>
@@ -377,7 +406,7 @@
             <span class="icon" aria-hidden="true">👑</span>
             <span class="body">
               <span class="title-row">
-                <span class="title">Survive of Empire</span>
+                <span class="title t-survive">Survive of Empire</span>
                 <span class="kana">サバイブ オブ エンパイア</span>
               </span>
               <p class="desc">移動だけで攻撃は自動のヴァンサバ風サバイバー（15分生き残り、武器進化、2人協力）</p>
@@ -392,7 +421,7 @@
             <span class="icon" aria-hidden="true">💣</span>
             <span class="body">
               <span class="title-row">
-                <span class="title">ドキハラワクバグ解除団！</span>
+                <span class="title t-bagu">ドキハラワクバグ解除団！</span>
               </span>
               <p class="desc">1人が爆弾、もう1人がマニュアルだけを見て声で指示し合う協力解除ゲーム（仕掛け10種×10パターン、難易度5段階）</p>
               <span class="meta"><span class="ver">バージョン 1</span></span>
@@ -406,7 +435,7 @@
             <span class="icon" aria-hidden="true">⚽</span>
             <span class="body">
               <span class="title-row">
-                <span class="title">Pyuribouros de futbol！</span>
+                <span class="title t-futbol">Pyuribouros de futbol！</span>
               </span>
               <p class="desc">実力関係なしのハチャメチャフットボール（1v1/2v2/3v3、空き枠はBOT補充、オンラインでチーム戦、ステージ7種、カオスイベント14種）</p>
               <span class="meta"><span class="ver">バージョン 2</span></span>
@@ -420,11 +449,26 @@
             <span class="icon" aria-hidden="true">🎣</span>
             <span class="body">
               <span class="title-row">
-                <span class="title">Fishing Islands</span>
+                <span class="title t-fishing">Fishing Islands</span>
                 <span class="kana">フィッシング アイランズ</span>
               </span>
               <p class="desc">3D釣りライフ・鈴田県・図鑑131種</p>
               <span class="meta"><span class="ver">バージョン 22</span></span>
+            </span>
+            <span class="arrow" aria-hidden="true">›</span>
+          </a>
+        </li>
+
+        <li>
+          <a class="game" href="https://konbkon0308-afk.github.io/for-q/" target="_blank" rel="noopener">
+            <span class="icon" aria-hidden="true">🏥</span>
+            <span class="body">
+              <span class="title-row">
+                <span class="title t-forq">For Q</span>
+                <span class="kana">フォー キュー</span>
+              </span>
+              <p class="desc">一人称の謎解き脱出ホラー・廃病院・2人協力</p>
+              <span class="meta"><span class="ver">バージョン 2</span></span>
             </span>
             <span class="arrow" aria-hidden="true">›</span>
           </a>
